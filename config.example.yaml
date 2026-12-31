@@ -1,0 +1,25 @@
+global:
+  environment: production
+  log_level: INFO
+
+detection_rules:
+  sensitive_accounts:
+    - "admin"
+    - "zyfwp"
+    - "root"
+    - "manageengine"
+  suspicious_upload_paths:
+    - "/servicedesk/UploadServlet"
+    - "/dms/UploadFile"
+    - "/ispmgr"
+  malicious_extensions:
+    - ".jsp"
+    - ".war"
+    - ".sh"
+    - ".exe"
+
+intel_providers:
+  abuseipdb:
+    enabled: false
+    api_key: "YOUR_API_KEY"
+    threshold: 50
